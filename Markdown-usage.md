@@ -1,0 +1,13 @@
+To let django parse text as markdown you to do 2 things
+
+1. Activate the markdown code in the corresponding template: {% load markdown_deux_tags %}
+2. Everything that has to be parsed as markdown should be followed and marked with |markdown .
+
+Here is an example from flatpages:
+```{% extends "base.html" %}
+{% load markdown_deux_tags %}
+
+{% block content %}
+    <h2>{{ flatpage.title }}</h2>
+    <p> {{ flatpage.content|markdown }}</p>
+{% endblock %}```
