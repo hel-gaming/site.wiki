@@ -13,3 +13,6 @@ Here is an example from flatpages:
     {% endblock %}
 
 For more infos on the markdown **parsing** please check the README of [django-markdown-deux](https://github.com/trentm/django-markdown-deux)
+
+
+To add markdown-wysiwyg editors to other areas than the flatpages admin area defer to [django-markdown](https://github.com/klen/django_markdown)
