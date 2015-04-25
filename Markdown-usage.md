@@ -11,3 +11,5 @@ Here is an example from flatpages:
     <h2>{{ flatpage.title }}</h2>
     <p> {{ flatpage.content|markdown }}</p>
 {% endblock %}```
+
+For more infos on the markdown **parsing** please check the README of [django-markdown-deux](https://github.com/trentm/django-markdown-deux)
